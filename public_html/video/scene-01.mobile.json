@@ -1,0 +1,58 @@
+{
+  "schema_version": "scene-01.v1",
+  "scene_id": "scene-01",
+  "target": "mobile",
+  "asset_status": "ready",
+  "source_file": "/assets/video/scene-01-mobile-source.mp4",
+  "video_file": "/video/scene-01-mobile.mp4",
+  "poster_file": "/video/poster_scene-01-mobile.webp",
+  "fps": 24,
+  "frame_count": 191,
+  "start_time_seconds": 0,
+  "end_time_seconds": 7.959,
+  "last_frame_index": 190,
+  "scroll": {
+    "start_progress": 0,
+    "end_progress": 1
+  },
+  "camera_pose": {
+    "position": [
+      0,
+      1.6,
+      1.8
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "fov_degrees": 50,
+    "aspect": 0.5625,
+    "projection": "perspective"
+  },
+  "renderer": {
+    "tone_mapping": "ACESFilmic",
+    "exposure": 1
+  },
+  "handoff": {
+    "event_name": "enter-store",
+    "trigger": "scrollProgress >= 0.999",
+    "fire_once": true,
+    "static_hold_seconds": 0.23
+  },
+  "poster_sources": [
+    {
+      "src": "/video/poster_scene-01-mobile-360.webp",
+      "width": 360
+    },
+    {
+      "src": "/video/poster_scene-01-mobile-720.webp",
+      "width": 720
+    },
+    {
+      "src": "/video/poster_scene-01-mobile-1080.webp",
+      "width": 1080
+    }
+  ]
+}
