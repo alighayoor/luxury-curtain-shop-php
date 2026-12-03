@@ -1,0 +1,1 @@
+import{m as e,q as t}from"./index-Dltxad7n.js";var n=t();function r({value:t,className:r,includeSuffix:i=!0}){return(0,n.jsx)(`span`,{className:r,children:e(t,i)})}export{r as t};
